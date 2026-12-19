@@ -15,3 +15,7 @@ This is my first graphics project and it is a minecraft clone. It is made with o
 
 1. go to build folder
 2. click prog.exe file
+
+average fps on RTX5070
+<img width="1056" height="887" alt="image" src="https://github.com/user-attachments/assets/8cfad1ac-bb0a-4eff-9b1d-15fab8f1813c" />
+
